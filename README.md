@@ -57,6 +57,7 @@ GitHub (HTTPS) → Azure Data Factory → Azure Data Lake Storage (raw)
 | ADLS raw and refined containers | ![ADLS](docs/screenshots/adls.png) |
 | Databricks notebook | ![Databricks](docs/screenshots/databricks.png) |
 | Synapse query | ![Synapse](docs/screenshots/synapse.png) |
+| Data Load in Power BI | ![Power BI](docs/screenshots/dl_powerbi.png) |
 | Power BI dashboard | ![Power BI](docs/screenshots/powerbi.png) |
 
 ## Repository Structure
