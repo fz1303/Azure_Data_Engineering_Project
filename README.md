@@ -14,8 +14,7 @@ GitHub (HTTPS) → Azure Data Factory → Azure Data Lake Storage (raw)
               → Azure Synapse Analytics → Power BI
 ```
 
-Data Pipeline Architecture[docs/Data_Pipeline_Architecture.png]
-
+![Data Pipeline Architecture](docs/Data_Pipeline_Architecture.png)
 | Stage | Service | Purpose |
 |---|---|---|
 | Ingestion | Azure Data Factory | Pulls the raw CSV from GitHub over HTTPS |
