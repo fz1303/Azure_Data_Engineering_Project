@@ -14,7 +14,7 @@ GitHub (HTTPS) → Azure Data Factory → Azure Data Lake Storage (raw)
               → Azure Synapse Analytics → Power BI
 ```
 
-![Pipeline diagram](docs/pipeline_diagram.png)
+Data Pipeline Architecture([docs/pipeline_diagram.png]
 
 | Stage | Service | Purpose |
 |---|---|---|
