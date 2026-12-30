@@ -81,6 +81,4 @@ Azure Data Factory · Azure Data Lake Storage Gen2 · Azure Databricks · Apache
 4. Run the SQL scripts in `synapse/`.
 5. Open `powerbi/` in Power BI Desktop and refresh the data source.
 
-## Author
 
-ABC · [LinkedIn](your-link) · [GitHub](your-link)
