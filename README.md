@@ -36,10 +36,8 @@ GitHub (HTTPS) → Azure Data Factory → Azure Data Lake Storage (raw)
 ## Pipeline Steps
 
 1. **Ingest:** an ADF pipeline copies `NYC_Jobs.csv` from GitHub into the raw container in ADLS.
-2. **Transform:** a Databricks notebook reads the raw file with Spark and:
-   - [describe your cleaning steps, e.g. handling missing values, removing duplicates, casting salary fields to numbers]
-   - [describe any enrichment or derived columns]
-3. **Store:** the transformed data is written to ADLS as Parquet in the refined container.
+2. **Transform:** a Databricks notebook reads the raw CSV with PySpark and filters the DataFrame to keep only full-time job postings.
+3. **Store:** the filtered DataFrame is written to Azure Blob Storage as CSV, with access to the storage account set up using an access key.
 4. **Analyse:** Azure Synapse Analytics runs queries on the refined data.
 5. **Visualise:** Power BI connects to Synapse and displays the dashboards.
 
